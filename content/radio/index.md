@@ -35,10 +35,13 @@ Joan As Police Woman - Flushed Chest\
 Anita Lane - Do the Kamasutra\
 Neil Young - Down by the River (Live at Massey Hall 1971)\
 Six Organs Of Admittance - Old Dawn\
+Little Chair - Crab Song\
 King Krule, Raveena - Seagirl\
 Alvvays - Tile By Tile\
 Catherine Irwin, Bonnie "Prince" Billy - Mockingbird\
+White Gourd - Be Moved By The Moon\
 Folk Bitch Trio - Cathode Ray\
+Famous Mammals - Two Other Stations\
 Alsarah & the Nubatones - Sudani\
 Itasca - Olympia
 
