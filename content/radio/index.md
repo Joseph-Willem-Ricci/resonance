@@ -21,6 +21,27 @@ Or listen to my last four shows below :)
 caption="The WXDU Studio">}}
 {{</figure>}}
 
+[Wednesday, November 25, 2026 8-9am Tidal Playlist](https://tidal.com/playlist/48b35be3-eb65-4911-a91d-32909256cea4)
+
+~ {{< audio src="east.ogg" >}} ~
+
+Anushka Chkheidze, Robert Lippok - II\
+Loraine James, KeiyaA - Let U Go\
+Sri Salil Kumar-Mittra - Improvisation\
+Stones Taro - Silty Echo\
+S. Carey - Crown the Pine\
+Miranda Sex Garden - Lovely Joan\
+Joan As Police Woman - Flushed Chest\
+Anita Lane - Do the Kamasutra\
+Neil Young - Down by the River (Live at Massey Hall 1971)\
+Six Organs Of Admittance - Old Dawn\
+King Krule, Raveena - Seagirl\
+Alvvays - Tile By Tile\
+Catherine Irwin, Bonnie "Prince" Billy - Mockingbird\
+Folk Bitch Trio - Cathode Ray\
+Alsarah & the Nubatones - Sudani\
+Itasca - Olympia
+
 [Wednesday, November 18, 2026 8-9am Tidal Playlist](https://tidal.com/playlist/e4036837-4928-447f-b529-4fbd93b854dc)
 
 ~ {{< audio src="north.ogg" >}} ~
@@ -88,10 +109,7 @@ Steve Bates - Battles and sieges and street trees\
 Daniel Bachman - Orange County Serenade\
 Devin Maxwell - Cloudseeding 14
 
-[Tuesday, October 27, 2026 8-9am Tidal Playlist](https://tidal.com/playlist/c86dae95-2d62-4729-974c-d95b9edfd066)
-
-~ {{< audio src="east.ogg" >}} ~
-
+[Tuesday, October 27, 2026 8-9am Tidal Playlist](https://tidal.com/playlist/c86dae95-2d62-4729-974c-d95b9edfd066)\
 Bowerbirds - No One Left in the Garden\
 Squirrel Flower - Weightless, Untethered\
 The Yummy Fur - Say Hello\
