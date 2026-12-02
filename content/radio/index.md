@@ -11,7 +11,7 @@ featured_image: "5AF3E6B9-0158-44D4-B30E-ED6DCF1603C4.png"
 draft: false
 ---
 
-I'm DJing on WXDU 8-9am on Tuesdays (formerly Wednesdays). Tune in live at 88.7fm in the Durham area, or online at [wxdu.org](https://wxdu.org/)
+I'm DJing on WXDU 8-9am on Wednesdays (formerly Tuesdays (formerly Wednesdays)). Tune in live at 88.7fm in the Durham area, or online at [wxdu.org](https://wxdu.org/)
 
 [Listen to (almost) everything I've played on WXDU on Tidal here](https://tidal.com/playlist/3f03241f-b1df-4fe2-8600-9b2ecfafd60a)
 
@@ -20,6 +20,28 @@ Or listen to my last four shows below :)
 {{<figure src="5AF3E6B9-0158-44D4-B30E-ED6DCF1603C4.png"
 caption="The WXDU Studio">}}
 {{</figure>}}
+
+[Wednesday, December 2, 2026 8-9am Tidal Playlist](https://tidal.com/playlist/d2b955cb-5cef-4885-9cab-38ffd905fcfc)
+
+~ {{< audio src="south.ogg" >}} ~
+
+Curbside Lambsear - Avril\
+Duster - Lomo\
+B. Fleischmann - Not Given Lightly\
+Gnod - Three Tree's (Part 1)\
+Horsegirl - Billy\
+Tenci - Earthquake\
+Peach Kelli Pop - Nude Beach\
+Russian Circles - Arletta\
+Ezra Collective - Part 1\
+Galcher Lustwerk - Been A Long Night\
+Lust for Youth, Soho Rezanejad - Display\
+Tarwater - The Pomps Of The Subsoil\
+Park Hye Jin, Nosah Thing - CLOUDS\
+Mind Over Mirrors - Glossolaliac\
+GULFF - twenty-four\
+Pablo Bolivar - Just Perfect Landscapes (Album Reprise)\
+The Soft Pink Truth - Joybreath
 
 [Wednesday, November 25, 2026 8-9am Tidal Playlist](https://tidal.com/playlist/48b35be3-eb65-4911-a91d-32909256cea4)
 
@@ -89,10 +111,7 @@ Lalitree Darnielle - Dark Matter\
 Sophia Loizou - Artificial Infinite\
 Revelators Sound System - Collected Water
 
-[Tuesday, November 3, 2026 8-9am Tidal Playlist](https://tidal.com/playlist/66feaea3-d2fa-44fe-9c59-5fdeba7f2f85)
-
-~ {{< audio src="south.ogg" >}} ~
-
+[Tuesday, November 3, 2026 8-9am Tidal Playlist](https://tidal.com/playlist/66feaea3-d2fa-44fe-9c59-5fdeba7f2f85)\
 Oliver Coates, Malibu - Soaring X\
 Croche - Lying Down\
 Oklou - blade bird\
