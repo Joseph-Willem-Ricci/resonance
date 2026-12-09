@@ -21,6 +21,29 @@ Or listen to my last four shows below :)
 caption="The WXDU Studio">}}
 {{</figure>}}
 
+[Wednesday, December 9, 2026 8-9am Tidal Playlist](https://tidal.com/playlist/9a0536b5-6f6e-4f05-8fc1-2cabb80a9e1c)
+
+~ {{< audio src="west.ogg" >}} ~
+
+earth moon transit - Heart Beat Like Bees Wings\
+Florry - Sexy\
+Mildred - Green Car\
+caroline - Skydiving onto the library roof\
+Casino versus Japan - Single Variation Of Two\
+Michael Nau - Even So\
+Lush - Sunbathing\
+Ora Cogan - Limits\
+M.E.S.H. - Ihnaemiauimx\
+THe Mountain Goats - Days\
+Lupe Fiasco - Bigfoot\
+Happy Axe - You're Only a Guest Here\
+Alex Bonney, Tim Giles, Alcyona Mick - Snow Falling On Snow\
+Kllo - Maybe We Could\
+Ana Quiroga, Leilehua Lanzilotti - Expectation\
+Wisp - Breathe onto me\
+Topdown Dialectic - A1\
+Eros and the Eschaton - Heaven Inside
+
 [Wednesday, December 2, 2026 8-9am Tidal Playlist](https://tidal.com/playlist/d2b955cb-5cef-4885-9cab-38ffd905fcfc)
 
 ~ {{< audio src="south.ogg" >}} ~
@@ -37,7 +60,7 @@ Ezra Collective - Part 1\
 Galcher Lustwerk - Been A Long Night\
 Lust for Youth, Soho Rezanejad - Display\
 Tarwater - The Pomps Of The Subsoil\
-Park Hye Jin, Nosah Thing - CLOUDS\
+Park Hye Jin, Nosaj Thing - CLOUDS\
 Mind Over Mirrors - Glossolaliac\
 GULFF - twenty-four\
 Pablo Bolivar - Just Perfect Landscapes (Album Reprise)\
@@ -90,10 +113,7 @@ Ibibio Sound Machine - Love\
 Samantha Glass - Blankets\
 The Watergirls - The Whole Of The Moon (Radio Edit)
 
-[Tuesday, November 10, 2026 8-9am Tidal Playlist](https://tidal.com/playlist/3da9a46d-8586-4678-9df3-640819935f36)
-
-~ {{< audio src="west.ogg" >}} ~
-
+[Tuesday, November 10, 2026 8-9am Tidal Playlist](https://tidal.com/playlist/3da9a46d-8586-4678-9df3-640819935f36)\
 Sigh - Kushukankyo\
 Halasan Bazar - Go Out in Joy\
 CCFX - Ode\
