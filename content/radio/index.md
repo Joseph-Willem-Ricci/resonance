@@ -21,6 +21,27 @@ Or listen to my last four shows below :)
 caption="The WXDU Studio">}}
 {{</figure>}}
 
+[Wednesday, December 16, 2026 8-9am Tidal Playlist](https://tidal.com/playlist/3e603d3b-f789-4118-aaee-63feaac5350c)
+
+no recording :(
+
+Edith Frost - Another Year\
+DARKSIDE - Hell Suite, Pt. I\
+Nadah El Shazly - Laini Tani\
+Piero Piccioni - Charms\
+Shygirl - Eternal\
+Aventurnas de Kirlian - En invierno\
+ARISTEO - Ascenso\
+Rhiannon Giddens & Justin Robinson - Duck's Eyeball\
+Balmorhea - Shore\
+Warpaint - Feeling Alright\
+Farewell Phoenix - Spectre Halo\
+Kohti Tuhoa - Paratiisi\
+Xiu Xiu, Liz Harris - A Bottle of Rum\
+Oren Ambarchi, Johan Berthing, Andreas Werliin - Eptá\
+Saya Gray - PUDDLE ( OF ME )\
+HAAi - Re-HUMANiSE
+
 [Wednesday, December 9, 2026 8-9am Tidal Playlist](https://tidal.com/playlist/9a0536b5-6f6e-4f05-8fc1-2cabb80a9e1c)
 
 ~ {{< audio src="west.ogg" >}} ~
