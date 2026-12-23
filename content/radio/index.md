@@ -21,6 +21,29 @@ Or listen to my last four shows below :)
 caption="The WXDU Studio">}}
 {{</figure>}}
 
+[Wednesday, December 23, 2026 8-9am Tidal Playlist](https://tidal.com/playlist/690dbb94-c618-40f7-9f6d-98fbdf7b309e)
+
+~ {{< audio src="center.ogg" >}} ~
+
+Julie Pavon - Don't Call Me Out\
+Winter - crimson enclosure\
+Chrous Grant - Have Yourself a Merry Little Christmas (DR Output Live Session)\
+Croatian Amor & Lust for Youth - Strike Gently (feat. Soho Rezanejad) [Eurostar Mix]\
+Greg Mendez - I Wanna Feel Pretty\
+Valgeir Sigurðsson - Grýlukvæði\
+Omertà - Air Instrumental\
+Moaning - Make It Stop\
+Animal Collective - Good Lovin Outside\
+Emma Beko - Waiting\
+James K - Stretch Deep\
+Augustus Pablo - One Step Dub\
+SPRINTS - Better\
+The Womack Sisters - I Just Don't Want You (To Say Goodbye)\
+Isaiah J. Thompson - Auld Lang Syne\
+Live Skull - Music Doesn't Exist\
+Marc Ribot Quartet - Faucets of Terrible\
+Nadia Khan - Sorting Through
+
 [Wednesday, December 16, 2026 8-9am Tidal Playlist](https://tidal.com/playlist/3e603d3b-f789-4118-aaee-63feaac5350c)
 
 no recording :(
