@@ -25,6 +25,15 @@ caption="The WXDU Studio">}}
 
 ~ {{< audio src="center.ogg" >}} ~
 
+<iframe
+    src="https://embed.tidal.com/playlists/690dbb94-c618-40f7-9f6d-98fbdf7b309e"
+    width="700"
+    height="120"
+    allow="encrypted-media; fullscreen; clipboard-write https://embed.tidal.com; web-share"
+    sandbox="allow-same-origin allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox"
+    style="color-scheme: dark">
+</iframe>
+
 Julie Pavon - Don't Call Me Out\
 Winter - crimson enclosure\
 Chrous Grant - Have Yourself a Merry Little Christmas (DR Output Live Session)\
